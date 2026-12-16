@@ -1,0 +1,8 @@
+﻿namespace StudentMS.Application.DTOs.Courses;
+
+public class CreateCourseDto
+{
+    public string Title { get; set; } = string.Empty;
+    public string Code { get; set; } = string.Empty;
+    public int Credit { get; set; }
+}
